@@ -1,0 +1,23 @@
+﻿@model Student[]
+<div class=text-center>
+    <h1 class="display-4">@ViewData["Message"]</h1>
+    <p>@ViewBag.Title</p>
+    <p>@TempData["Message"]</p>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var student in Model)
+            {
+                <tr>
+                    <td>@student.FirstName</td>
+                    <td>@student.LastName</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
